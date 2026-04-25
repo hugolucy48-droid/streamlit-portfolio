@@ -1,0 +1,12 @@
+import streamlit as st
+st.title("🛠️ Skills")
+st.subheader("💻 Programmer")
+st.progress(70)
+st.write("Python")
+st.subheader("🎨 Design")
+st.progress(80)
+st.write("Canva")
+st.subheader("🧩 Tools")
+st.write("- Github")
+st.write("- VS code")
+st.write("- Streamlit")
